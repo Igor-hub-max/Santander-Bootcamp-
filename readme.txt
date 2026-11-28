@@ -1,4 +1,4 @@
-### ataque de forca bruta com hydra ###
+### ataque de forca bruta com medusa ###
 
 1 - Testando se alvo esta ativo com comando PING
 
